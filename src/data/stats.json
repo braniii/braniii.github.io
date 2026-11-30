@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "totals": {
-    "downloads": 203987,
-    "citations": 240,
-    "stars": 407
+    "downloads": 204626,
+    "citations": 244,
+    "stars": 411
   },
   "packages": {
     "prettypyplot": {
-      "pypi": 78483,
+      "pypi": 78676,
       "conda": 12697,
-      "total": 91180
+      "total": 91373
     },
     "Fokker-Planck Score Learning": {
-      "pypi": 1445,
-      "total": 1445
+      "pypi": 1471,
+      "total": 1471
     },
     "msmhelper": {
-      "pypi": 20756,
-      "conda": 22254,
-      "total": 43010
+      "pypi": 20903,
+      "conda": 22258,
+      "total": 43161
     },
     "dcTMD": {
-      "pypi": 8944,
-      "conda": 4147,
-      "total": 13091
+      "pypi": 8993,
+      "conda": 4152,
+      "total": 13145
     },
     "MoSAIC": {
-      "pypi": 22383,
-      "conda": 17679,
-      "total": 40062
+      "pypi": 22495,
+      "conda": 17684,
+      "total": 40179
     },
     "NorMI": {
-      "pypi": 8970,
+      "pypi": 9068,
       "conda": 6229,
-      "total": 15199
+      "total": 15297
     }
   },
   "stars": {
-    "trale": 255,
+    "trale": 259,
     "prettypyplot": 12,
     "fontawesome": 50,
     "Fokker-Planck Score Learning": 10,
@@ -49,13 +49,13 @@
   "articles": {
     "10.21105/joss.10244": 0,
     "10.1063/5.0327436": 1,
-    "10.1021/acs.jpclett.6c00341": 1,
+    "10.1021/acs.jpclett.6c00341": 2,
     "10.1021/acs.jpcb.5c04579": 4,
     "10.1063/5.0217960": 34,
     "10.1021/acs.jpclett.3c01561": 26,
     "10.21105/joss.05339": 10,
-    "10.1021/acs.jctc.3c00240": 31,
-    "10.1021/acs.jctc.2c00337": 66,
+    "10.1021/acs.jctc.3c00240": 32,
+    "10.1021/acs.jctc.2c00337": 68,
     "10.1021/acs.jctc.0c00774": 21,
     "10.1063/1.5081767": 40
   }
