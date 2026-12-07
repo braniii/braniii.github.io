@@ -1,45 +1,45 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "totals": {
-    "downloads": 204626,
+    "downloads": 205721,
     "citations": 244,
-    "stars": 411
+    "stars": 415
   },
   "packages": {
     "prettypyplot": {
-      "pypi": 78676,
-      "conda": 12697,
-      "total": 91373
+      "pypi": 79076,
+      "conda": 12741,
+      "total": 91817
     },
     "Fokker-Planck Score Learning": {
-      "pypi": 1471,
-      "total": 1471
+      "pypi": 1493,
+      "total": 1493
     },
     "msmhelper": {
-      "pypi": 20903,
-      "conda": 22258,
-      "total": 43161
+      "pypi": 21063,
+      "conda": 22291,
+      "total": 43354
     },
     "dcTMD": {
-      "pypi": 8993,
-      "conda": 4152,
-      "total": 13145
+      "pypi": 9091,
+      "conda": 4171,
+      "total": 13262
     },
     "MoSAIC": {
-      "pypi": 22495,
-      "conda": 17684,
-      "total": 40179
+      "pypi": 22671,
+      "conda": 17715,
+      "total": 40386
     },
     "NorMI": {
-      "pypi": 9068,
-      "conda": 6229,
-      "total": 15297
+      "pypi": 9161,
+      "conda": 6248,
+      "total": 15409
     }
   },
   "stars": {
-    "trale": 259,
+    "trale": 262,
     "prettypyplot": 12,
-    "fontawesome": 50,
+    "fontawesome": 51,
     "Fokker-Planck Score Learning": 10,
     "msmhelper": 11,
     "dcTMD": 17,
