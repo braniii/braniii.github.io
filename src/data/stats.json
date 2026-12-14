@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "totals": {
-    "downloads": 205721,
-    "citations": 244,
-    "stars": 415
+    "downloads": 207271,
+    "citations": 246,
+    "stars": 417
   },
   "packages": {
     "prettypyplot": {
-      "pypi": 79076,
-      "conda": 12741,
-      "total": 91817
+      "pypi": 79773,
+      "conda": 12840,
+      "total": 92613
     },
     "Fokker-Planck Score Learning": {
-      "pypi": 1493,
-      "total": 1493
+      "pypi": 1512,
+      "total": 1512
     },
     "msmhelper": {
-      "pypi": 21063,
-      "conda": 22291,
-      "total": 43354
+      "pypi": 21206,
+      "conda": 22390,
+      "total": 43596
     },
     "dcTMD": {
-      "pypi": 9091,
-      "conda": 4171,
-      "total": 13262
+      "pypi": 9187,
+      "conda": 4212,
+      "total": 13399
     },
     "MoSAIC": {
-      "pypi": 22671,
-      "conda": 17715,
-      "total": 40386
+      "pypi": 22842,
+      "conda": 17788,
+      "total": 40630
     },
     "NorMI": {
-      "pypi": 9161,
-      "conda": 6248,
-      "total": 15409
+      "pypi": 9238,
+      "conda": 6283,
+      "total": 15521
     }
   },
   "stars": {
-    "trale": 262,
+    "trale": 264,
     "prettypyplot": 12,
     "fontawesome": 51,
     "Fokker-Planck Score Learning": 10,
@@ -51,11 +51,11 @@
     "10.1063/5.0327436": 1,
     "10.1021/acs.jpclett.6c00341": 2,
     "10.1021/acs.jpcb.5c04579": 4,
-    "10.1063/5.0217960": 34,
+    "10.1063/5.0217960": 35,
     "10.1021/acs.jpclett.3c01561": 26,
     "10.21105/joss.05339": 10,
     "10.1021/acs.jctc.3c00240": 32,
-    "10.1021/acs.jctc.2c00337": 68,
+    "10.1021/acs.jctc.2c00337": 69,
     "10.1021/acs.jctc.0c00774": 21,
     "10.1063/1.5081767": 40
   }
